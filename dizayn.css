@@ -238,12 +238,7 @@ video {
 }
 
 
-.rasm-kichik {
-  width: 200px;      
-  height: auto;        
-  object-fit: cover;   
-  border-radius: 8px; 
-}
+
 #modal-image {
     width: 100%;
     max-width: 350px;
