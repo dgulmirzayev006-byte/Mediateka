@@ -73,6 +73,13 @@ body {                                         /* asosiy body */
     gap: 8px;
   }
 }
+.media-box {
+  max-width: 320px;
+  width: 100%;
+  height: 200px;
+  object-fit: contain; /* Rasm yoki videoni buzmasdan o'lchamga mos kesadi */
+  border-radius: 8px;
+}
 
 
 /* Anime sahifasi uchun zamonaviy dizayn */
